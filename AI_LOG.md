@@ -19,3 +19,11 @@ I asked Codex to complete the planned system and prepare a concise demonstration
 The final version keeps the common scoring rule and deterministic tie break. It adds MSD titles and artists so a listener can identify recordings. It stores track positions in compact posting arrays and looks up existing counts instead of duplicating the weights. The genre view uses within-genre rates because the groups differ sharply in size.
 
 A temporary copy replaced accumulation with assignment. The two-term test failed with A, C, B instead of B, A, C. The working version keeps the accumulator and checks both a hand-computed ranking and randomized examples against an independent calculation. The benchmark includes a very common word to show where the advantage narrows.
+
+## December 13, 2026 — recording setup
+
+I asked Codex to put the app and the ranking test in adjacent browser tabs for my recording. I used a local presentation page that reads the falsification line and the test source from this project and runs the same pytest command listed in the README. I kept that page outside the repository because the test runs directly from the command line.
+
+## December 13, 2026 — submission check
+
+I recorded the demonstration and asked Codex to rename the video, make the repository public, verify the deliverables and submit them on Canvas. The README now gives the clone command without the earlier private-access instruction so graders can follow it directly. The search implementation and the recorded ranking test are unchanged.

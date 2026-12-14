@@ -6,7 +6,7 @@ Suppose I remember a train at night but have forgotten the song title. Which rec
 
 ## Run from a fresh clone
 
-Use 64-bit CPython 3.11 and Git. Clone with an account that has access to this private repository. Run commands from the repository root. The first download needs internet access. Allow about 200 MB for the uncompressed research data and a few GB of available RAM for the full app.
+Use 64-bit CPython 3.11 and Git. After cloning, run the commands from the repository root. The first download needs internet access. Allow about 200 MB for the uncompressed research data and a few GB of available RAM for the full app.
 
 ```sh
 git clone https://github.com/yjlog/lyric-theme-search.git
